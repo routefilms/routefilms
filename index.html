@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Route Films - Orçamento Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <img src="logoroutefilmsbranca.png" alt="Route Films" class="logo">
+            </div>
+            <div class="social-info">
+                <a href="https://www.instagram.com/route_films/" target="_blank" class="instagram-link">
+                    <i class="fab fa-instagram"></i>
+                    <span>Veja nosso trabalho</span>
+                </a>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="chatbot-container">
+                <div class="chat-header">
+                    <div class="chat-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="chat-title">
+                        <h2>Assistente Virtual</h2>
+                        <span class="status">Online</span>
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Mensagens do chat serão inseridas aqui -->
+                </div>
+
+                <div class="chat-input-container" id="chatInputContainer">
+                    <div class="input-wrapper">
+                        <input type="text" id="messageInput" placeholder="Digite sua mensagem..." disabled>
+                        <button id="sendButton" disabled>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="chat-buttons" id="chatButtons">
+                    <!-- Botões de opção serão inseridos aqui -->
+                </div>
+
+                <div class="calendar-container hidden" id="calendarContainer">
+                    <!-- Calendário será inserido aqui -->
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Route Films - Fotografia e Vídeo</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
